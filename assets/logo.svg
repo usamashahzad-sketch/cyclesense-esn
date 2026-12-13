@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" width="220" height="56">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#19E3D0"/><stop offset="1" stop-color="#10B981"/></linearGradient></defs>
+  <g transform="translate(4,4)" fill="none" stroke="url(#g)" stroke-width="2" stroke-linecap="round">
+    <circle cx="24" cy="24" r="21"/>
+    <circle cx="24" cy="24" r="3.2" fill="url(#g)" stroke="none"/>
+    <path d="M24 24 L24 3 M24 24 L45 24 M24 24 L9.1 38.9 M24 24 L9.1 9.1 M24 24 L38.9 38.9" stroke-width="1.2" opacity="0.55"/>
+    <path d="M24 3 Q38 12 45 24 M45 24 Q40 36 38.9 38.9 M9.1 38.9 Q14 20 24 3 M9.1 9.1 Q22 14 38.9 38.9" stroke-width="1.1" opacity="0.9"/>
+    <g fill="#19E3D0" stroke="none"><circle cx="24" cy="3" r="2.6"/><circle cx="45" cy="24" r="2.6"/><circle cx="9.1" cy="38.9" r="2.6"/><circle cx="9.1" cy="9.1" r="2.6"/><circle cx="38.9" cy="38.9" r="2.6"/></g>
+  </g>
+  <text x="62" y="34" font-family="Geist, Segoe UI, Arial, sans-serif" font-size="25" font-weight="600" fill="#E8EDEC" letter-spacing="-0.5">Cycle<tspan fill="#19E3D0">Sense</tspan></text>
+  <text x="63" y="49" font-family="Geist, Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="500" fill="#8A9794" letter-spacing="1.2">ECHO STATE NETWORK</text>
+</svg>
